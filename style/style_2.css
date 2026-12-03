@@ -58,10 +58,17 @@ p{
     font-size: 110%;
 }
 
+#preslink{
+    margin-top: -2%;
+    font-size: 120%;
+    font-weight: 500;
+}
+
 table{
     justify-self: center;
     width: 40%;
     border-collapse: collapse;
+    margin-bottom: 5%;
 }
 
 caption{
@@ -88,4 +95,18 @@ img{
 #soustitre{
     font-size: 130%;
     font-weight: 600;
+}
+
+#linked{
+    color: blue;
+}
+
+.hotel{
+    border-radius: 10px;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.hotelname{
+    margin-top: -5%;
 }
