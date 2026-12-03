@@ -44,6 +44,7 @@ p{
     text-align: center;
     margin-top: 1%;
     margin-bottom: 1%;
+    font-size: 110%;
 }
 
 table{
@@ -71,4 +72,9 @@ img{
     border-radius: 10px;
     margin-bottom: 5%;
     margin-top: 2%;
+}
+
+#soustitre{
+    font-size: 130%;
+    font-weight: 600;
 }
