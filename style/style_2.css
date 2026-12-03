@@ -14,3 +14,61 @@ html * {
     background-repeat: no-repeat;
     background-position: center;
 }
+
+#title{
+    font-size: 560%;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration:underline;
+    color: red;
+    margin-top: -50%;
+    margin-bottom: 43%; 
+}
+
+.menu{
+    border-bottom: 4px rgb(158, 23, 23) solid;
+    border-top: 8px rgb(158, 23, 23) solid;
+}
+
+#link{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+p{
+    text-align: center;
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+
+table{
+    justify-self: center;
+    width: 40%;
+    border-collapse: collapse;
+}
+
+caption{
+    background-color: black;
+    color: white;
+}
+
+td{
+    text-align: center;
+    border: solid black 2px;
+}
+
+th{
+    border: solid black 2px;
+}
+
+img{
+    margin-left: 18%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    margin-top: 2%;
+}
